@@ -1,60 +1,92 @@
 # Weather Forecast Web App
 
 ## Overview
-This project is a Weather Forecast Web App built with JavaScript, HTML, and CSS.  
-The user enters a city name, and the app fetches weather data from the OpenWeatherMap API.  
-It displays temperature, conditions, humidity, and wind speed.  
-The app also shows a temperature trend graph using Chart.js.
+This project is a simple Weather Forecast Web App built using **HTML, CSS, and JavaScript**.  
+The user enters a city name, and the app retrieves real-time weather information from the **OpenWeatherMap API**.  
+It displays the temperature, weather condition, humidity, and wind speed.  
+
+The goal of this project was to practice DOM manipulation, API calls, functions, and basic front-end structure.
 
 ---
 
 ## How to Run the Project
-1. Download or clone the repository.
-2. Open the `index.html` file in your browser.
-3. Enter any city name.
-4. Weather data and a temperature graph will appear.
+
+### Requirements
+- A web browser  
+- Internet connection
+
+### Steps
+1. Download or clone the repository.  
+2. Open the folder **weather-app**.  
+3. Double-click **index.html** to open it in your browser.  
+4. Type a city name into the search box.  
+5. The app will display the weather information on the page.
 
 ---
 
-## JavaScript Features Demonstrated
-✔ Working with variables  
-✔ Functions  
-✔ DOM manipulation  
-✔ Fetching data using an API  
-✔ ES6 array method: `.map()`  
-✔ Event handling  
-✔ Error handling (stretch)  
-✔ Using a JavaScript library (Chart.js)
+## Repository Structure
+
+| File | Purpose |
+|------|---------|
+| **index.html** | Contains the webpage layout, input field, button, and sections to display weather data. |
+| **style.css** | Provides styling: layout, colors, spacing, fonts, etc. |
+| **script.js** | Contains the JavaScript logic: API request, DOM updates, and error handling. |
+| **README.md** | Documentation file describing the project. |
 
 ---
 
-## Functions List
-- **getWeather()** – main function that fetches API data  
-- **displayWeather()** – shows weather info on screen  
-- **displayChart()** – draws a temperature chart  
-- **map()** – used to create the temperature array  
+## Code Walkthrough
+
+### **1. API Request**
+In **script.js**, the `fetch()` function is used to call the OpenWeatherMap API using the city entered by the user.  
+The API returns JSON that includes:
+- temperature  
+- weather description  
+- humidity  
+- wind speed  
+
+These values are extracted and displayed on the page.
+
+### **2. DOM Manipulation**
+Values from the API response are inserted into the page using:
+- `document.getElementById()`  
+- `.innerText` to show temperature, humidity, wind speed, and condition
+
+### **3. Error Handling (Stretch Challenge)**
+If:
+- the user enters an invalid city, or  
+- the API request fails  
+
+…the app displays a friendly error message instead of breaking.
+
+### **4. What I Learned**
+- How to use `fetch()` to get data from an API  
+- How to update HTML content dynamically  
+- How to work with JSON responses  
+- How to structure a small web app  
+- How to handle errors using `try/catch` or conditional checks  
 
 ---
 
-## External Library  
-• **Chart.js CDN** — used for the temperature graph.
+## Main Functions
+
+- **getWeather()** — Fetches weather data from the API  
+- **displayWeather()** — Updates the webpage with the weather details  
+- **showError()** — Displays an error message when needed  
 
 ---
 
-## Stretch Challenge Completed  
-I used **exception handling**, which catches errors such as invalid city names and shows a message to the user.
+## Useful Websites
+- OpenWeatherMap API Docs  
+- MDN Web Docs (JavaScript)  
+- W3Schools JavaScript Reference  
 
 ---
 
-## Video Link
+## Video Link  
 *(Insert your 4–5 minute video link here)*
 
 ---
 
-## Screenshots
-*(Add screenshots of your app here)*
-
----
-
-## Author
-Giselle López
+## Author  
+**Giselle López**
